@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Player",
+  "description": "A secure Material You music player with an adaptive theme and a PIN-protected private vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
